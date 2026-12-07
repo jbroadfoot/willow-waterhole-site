@@ -813,6 +813,12 @@ footer a[href^="tel"],footer a[href^="mailto"]{color:#bcd0ad}
 .ev-tag.festival{background:#f4e6f0;color:#8a3a6f}
 .ev-tag.walk{background:#eceef0;color:#556}
 .ev-note{font-size:.88rem;color:#6b7763;margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+/* v6.12: Register buttons and drop-in lines (Black Sheep #3). Pairs with .btn .btn-green. */
+.ev-reg{padding:7px 16px;font-size:.82rem;margin-top:.6rem}
+.up-feature .ev-reg{margin-top:.1rem}
+.ev-dropin{font-size:.9rem;font-weight:700;color:var(--green);margin:.45rem 0 0;line-height:1.5}
+.ev-dropin a{color:var(--blue);font-weight:600}
+.ev-time{white-space:nowrap}
 
 .ev-tag{display:inline-block;font:700 .7rem/1 Nunito;letter-spacing:.08em;text-transform:uppercase;color:#6b7763;border:1px solid #c5cbbe;border-radius:99px;padding:3px 9px;margin-left:6px;vertical-align:middle}
 

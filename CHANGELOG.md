@@ -1,5 +1,16 @@
 # Willow Waterhole Website — Changelog
 
+## v6.12 · 2026-12-07 · Black Sheep round one: current status and basic fixes
+- Events: calendar refreshed to December. Past August to November items removed; Urban Paths Wellness Walk, Monthly Bird Survey, Volunteer Workday and Family Foraging Clinic added. Featured cards now Family Foraging Clinic and Volunteer Workday.
+- Black Sheep #3: Register button on every Eventbrite event (new `.ev-reg`, used with `.btn .btn-green`); drop-in Bird Survey says no registration is needed (new `.ev-dropin`).
+- Bird Survey partner updated to Birds Houston (formerly Houston Audubon) on the Events page; year-round cards now say the survey runs every month and workday dates vary.
+- Homepage: What's Happening list refreshed to December.
+- Black Sheep #2 (part one): new `contact.html` with phone, email, Conservancy Office and mailing address, plus a park hours CTA. `/contact`, `/contactform` and `/contact-us` now redirect to it instead of About. Contact Us link added to every footer.
+- Black Sheep #12 (part one): footer Translate row removed on all 27 pages until the reviewed Spanish pages ship in v6.16.
+- Black Sheep #5 (part one): duplicate homepage entry removed from `sitemap.xml`; `contact.html` added.
+- Events hero preload corrected to the image the hero actually uses.
+- Cache-bust unified at `?v=6.12` on all 27 pages (was a mix of 6.9, 6.10 and 6.11).
+
 ## v6.8 — 2026-08-16 · Consistency batch
 - Membership: 23 links (21 footers + homepage and Donate member cards) repointed from `getinvolved.html#member` to `membership.html`. Removes the two-hop path to the join form and a circular footer link on the membership page itself.
 - Capitalization: 20 proper-name uses of "greenway" capitalized. Six generic uses deliberately left lowercase — "create a major public greenway on...", "A unique urban greenway in southwest Houston", "into one walkable greenway" — plus a filename and an external URL slug. A blanket replace would have broken sentences written in Rounds 2 and 4.

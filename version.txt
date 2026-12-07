@@ -1,5 +1,7 @@
-WWGC build v6.9
-2026-08-16
+WWGC build v6.12
+2026-12-07
+(Current build. Notes for each round follow, oldest first; v6.12 is at the end.)
+
 Round 2: Conservancy visibility. Bill Burhans' general comment was that the word
 Conservancy is rarely seen, which hurts promotion and fundraising. This round names
 the organization in the four places a visitor is most likely to be deciding whether
@@ -577,3 +579,62 @@ STILL OPEN
   Images are in images/news/ and ready.
   Homepage repetition, six items.
   Bill's four questions.
+
+
+================================================================================
+ROUND 9 (v6.12) -- Black Sheep round one: current status and basic fixes
+================================================================================
+Source: claude/black-sheep-website-plan.md (project doc). Facts follow the current
+live Squarespace site, per Jay (Dec 4).
+
+EVENTS (events.html)
+  Past August to November listings removed. Watercolor Painting Class (Dec 6) dropped
+  as past at ship. December list: Urban Paths Wellness Walk (Dec 12), Monthly Bird
+  Survey, Volunteer Workday, Family Foraging Clinic (all Dec 19).
+  Featured cards: Family Foraging Clinic and Volunteer Workday, each with a Register
+  button. The cards stay whole-card links; the button is a styled span inside the
+  link, so there is no nested anchor.
+  Black Sheep #3: every Eventbrite event carries a Register button with an
+  event-specific aria-label. The Bird Survey (drop-in) says no registration is
+  needed and offers first-timers a mailto to Mary Ann, as the live site does.
+  Events at the office say "Conservancy Office" with the street address.
+  Year-round cards: Bird Survey "3rd Saturday, except December" -> "every month"
+  (the live site lists a Dec 19 survey) and Houston Audubon -> Birds Houston
+  (renamed Aug 2026); Volunteer Workday "2nd Saturday" -> "Monthly, see the calendar"
+  (December's falls on the 3rd Saturday).
+  Hero preload pointed at chalk-fest-community.jpg while the hero shows
+  bluebonnets-pavilion-sunrise.jpg. Corrected.
+
+HOMEPAGE (index.html)
+  What's Happening list: Dec 12 Wellness Walk, Dec 19 Volunteer Workday, Dec 19
+  Family Foraging Clinic. Prairie Boardwalk feature unchanged.
+
+CONTACT (new contact.html, Black Sheep #2 part one)
+  Hero "Get in touch." with the approved subline. Four cards on the existing
+  .getting-here-card pattern: call (281) 990-1459, email info@willowwaterhole.org,
+  Conservancy Office 5600 South Willow Drive #113 (call ahead; no office hours are
+  published), mail P.O. Box 35676, Houston TX 77235-5676. CTA answers "When is the
+  Greenway open?" and links to Plan Your Visit. ContactPage JSON-LD. The form comes
+  with the Bloomerang forms in v6.17.
+
+FOOTER (all 27 pages, three variants verified identical within each group)
+  Contact Us added to the Connect column after News & Stories.
+  Translate row removed (Black Sheep #12). Note: the 11 article footers carried
+  Vietnamese, Chinese and French Google Translate links as well as Espanol; those go
+  too. The v6.16 Espanol link will point to the reviewed /es/ pages.
+
+SITEMAP / REDIRECTS
+  Duplicate homepage <url> removed; contact.html added.
+  /contact, /contactform, /contact-us -> /contact.html (were /about.html).
+
+CSS
+  .ev-reg and .ev-dropin added beside the other .ev- rules, plus .ev-time nowrap so
+  event times no longer split mid-range on phones. Additive only.
+  Cache-bust unified at ?v=6.12 (pages were split across 6.9, 6.10 and 6.11).
+
+FLAGGED, NOT CHANGED
+  "Houston Audubon" still appears on index, about (2), thingstodo (2), lakes-trails
+  and prairie. Rename is a fact update for a later pass.
+  Footer address line still shows the park address (5300 Dryad Drive), which is right
+  for visitors; the Contact page carries the office and mailing addresses.
+
