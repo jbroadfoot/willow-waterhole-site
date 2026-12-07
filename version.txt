@@ -591,7 +591,13 @@ EVENTS (events.html)
   Past August to November listings removed. Watercolor Painting Class (Dec 6) dropped
   as past at ship. December list: Urban Paths Wellness Walk (Dec 12), Monthly Bird
   Survey, Volunteer Workday, Family Foraging Clinic (all Dec 19).
+<<<<<<< Updated upstream
   Featured cards: Family Foraging Clinic and Volunteer Workday, each with a Register
+=======
+  Featured cards: Family Foraging Clinic and Volunteer Workday (new images/events/
+  volunteer-workday-group.jpg, a recent workday group photo from Jay, cropped 16:9 at
+  1200x675; the weathervane photo read as a Scout project), each with a Register
+>>>>>>> Stashed changes
   button. The cards stay whole-card links; the button is a styled span inside the
   link, so there is no nested anchor.
   Black Sheep #3: every Eventbrite event carries a Register button with an
@@ -628,6 +634,13 @@ SITEMAP / REDIRECTS
   /contact, /contactform, /contact-us -> /contact.html (were /about.html).
 
 CSS
+<<<<<<< Updated upstream
+=======
+  .gh-equal modifier: equal-height .getting-here-card with buttons pinned to the bottom,
+  used on contact.html only; Visit is unchanged.
+  .gh-key on .gh-parking-value: ink at 1.05rem for primary info (Contact page). The
+  muted .gh-parking-value stays for secondary notes like Visit parking lots.
+>>>>>>> Stashed changes
   .ev-reg and .ev-dropin added beside the other .ev- rules, plus .ev-time nowrap so
   event times no longer split mid-range on phones. Additive only.
   Cache-bust unified at ?v=6.12 (pages were split across 6.9, 6.10 and 6.11).

@@ -1,11 +1,19 @@
 # Willow Waterhole Website — Changelog
 
 ## v6.12 · 2026-12-07 · Black Sheep round one: current status and basic fixes
+<<<<<<< Updated upstream
 - Events: calendar refreshed to December. Past August to November items removed; Urban Paths Wellness Walk, Monthly Bird Survey, Volunteer Workday and Family Foraging Clinic added. Featured cards now Family Foraging Clinic and Volunteer Workday.
 - Black Sheep #3: Register button on every Eventbrite event (new `.ev-reg`, used with `.btn .btn-green`); drop-in Bird Survey says no registration is needed (new `.ev-dropin`).
 - Bird Survey partner updated to Birds Houston (formerly Houston Audubon) on the Events page; year-round cards now say the survey runs every month and workday dates vary.
 - Homepage: What's Happening list refreshed to December.
 - Black Sheep #2 (part one): new `contact.html` with phone, email, Conservancy Office and mailing address, plus a park hours CTA. `/contact`, `/contactform` and `/contact-us` now redirect to it instead of About. Contact Us link added to every footer.
+=======
+- Events: calendar refreshed to December. Past August to November items removed; Urban Paths Wellness Walk, Monthly Bird Survey, Volunteer Workday and Family Foraging Clinic added. Featured cards now Family Foraging Clinic and Volunteer Workday, with a new recent workday photo (`images/events/volunteer-workday-group.jpg`).
+- Black Sheep #3: Register button on every Eventbrite event (new `.ev-reg`, used with `.btn .btn-green`); drop-in Bird Survey says no registration is needed (new `.ev-dropin`).
+- Bird Survey partner updated to Birds Houston (formerly Houston Audubon) on the Events page; year-round cards now say the survey runs every month and workday dates vary.
+- Homepage: What's Happening list refreshed to December.
+- Black Sheep #2 (part one): new `contact.html` with phone, email, Conservancy Office and mailing address, plus a park hours CTA. Cards are equal height with buttons aligned (new `.gh-equal` modifier on `.getting-here-grid`). Phone, email and addresses use the new `.gh-key` style: ink color at body size, matching how the site shows other key facts. `/contact`, `/contactform` and `/contact-us` now redirect to it instead of About. Contact Us link added to every footer.
+>>>>>>> Stashed changes
 - Black Sheep #12 (part one): footer Translate row removed on all 27 pages until the reviewed Spanish pages ship in v6.16.
 - Black Sheep #5 (part one): duplicate homepage entry removed from `sitemap.xml`; `contact.html` added.
 - Events hero preload corrected to the image the hero actually uses.
