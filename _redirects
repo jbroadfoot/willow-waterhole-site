@@ -2,7 +2,6 @@
 # Legacy Squarespace URLs → new site (verified against live site nav, July 2026)
 /frequently-asked-questions   /faqs.html            301
 /explore-engage               /thingstodo.html      301
-/lakes-trails                 /thingstodo.html      301
 /directions-parking           /visit.html#parking   301
 /hours                        /visit.html           301
 /outdoor-activities           /thingstodo.html      301
@@ -12,8 +11,7 @@
 /financials-reports           /about.html#financials 301
 /events                       /events.html          301
 /events-1                     /events.html          301
-/spring-2026-newsletter       /news.html            301
-/newsletters                  /news.html            301
+/spring-2026-newsletter       /newsletters.html     301
 /flood-control                /about.html#flood-control 301
 /willow-waterhole-bayou       /about.html#flood-control 301
 /houstons-flood-problem       /about.html#flood-control 301
@@ -48,3 +46,65 @@
 /membership                   /membership.html      301
 /annualfund                   /donate.html          301
 /pastnewsletter               /newsletters.html     301
+
+# v6.13 · Old Squarespace URLs that returned 404 on Netlify (tested Dec 4, 2026)
+# Black Sheep #5. Newsletter pages point to the archive until the web stories ship.
+# Pages
+/home                                     /                                 301
+/lakes-trails-bkup-07-15-25               /lakes-trails.html                301
+/willow-waterhole-trails-and-attractions  /lakes-trails.html                301
+/flood-control-stormwater-management      /about.html#flood-control         301
+/conservancy                              /about.html                       301
+/conservancy-supporters-2                 /about.html#partners              301
+/conservancy-supporters-old               /about.html#partners              301
+/new-page-2                               /                                 301
+# Events
+/calendar                                 /events.html                      301
+/recent-events                            /news.html                        301
+/recentevents                             /news.html                        301
+/conservancy-activities                   /events.html                      301
+# MusicFest
+/musicfest                                /news/2026-musicfest.html         301
+/musicfest-history                        /news/2026-musicfest.html         301
+/musicfest-after                          /news/2026-musicfest.html         301
+/musicfest-sponsors                       /news/2026-musicfest.html         301
+/festival-map                             /news/2026-musicfest.html         301
+/booth-sign-up                            /news/2026-musicfest.html         301
+/mf23qr                                   /news/2026-musicfest.html         301
+/mf2023-video                             /news/2026-musicfest.html         301
+/mf2023-webcast                           /news/2026-musicfest.html         301
+# Get involved
+/volunteer-sign-up                        /getinvolved.html#volunteer       301
+/corporate-volunteering                   /getinvolved.html#volunteer       301
+/volunteerwaiver                          /getinvolved.html#waiver          301
+/sponsor-sign-up                          /getinvolved.html                 301
+/support                                  /getinvolved.html                 301
+# Giving
+/ways-to-give-1                           /donate.html                      301
+/matchinggifts                            /donate.html                      301
+/tribute-program                          /donate.html                      301
+/flowers-for-a-lady                       /donate.html                      301
+/store                                    /donate.html                      301
+/digital-products-3-1                     /donate.html                      301
+/digital-products-3-2                     /donate.html                      301
+# Forms
+/reserve-your-event                       /faqs.html#hold-an-event          301
+/individual-form                          /getinvolved.html#volunteer       301
+/individual-form-2                        /getinvolved.html#volunteer       301
+/group-form                               /getinvolved.html#volunteer       301
+/contacttest                              /contact.html                     301
+# Newsletters
+/fall2025wateringhole                     /newsletters.html                 301
+/fall-2025-wateringhole-p2                /newsletters.html                 301
+/fall-2025-wateringhole-p3                /newsletters.html                 301
+/winter2026wateringhole-pg1               /newsletters.html                 301
+/winter-2026-wateringhole-p2              /newsletters.html                 301
+/winter2026wateringholep3                 /newsletters.html                 301
+/spring2026wateringhole-p3                /newsletters.html                 301
+/fall-2026-wateringhole                   /newsletters.html                 301
+/fall2026newsletterpg2                    /newsletters.html                 301
+/fall2026newsletterpg3                    /newsletters.html                 301
+# Wildcards last: old event detail pages, and Squarespace PDF links (/s/ files share
+# filenames with /newsletters/, so each old PDF link lands on the same PDF)
+/calendar/*                               /events.html                      301
+/s/*                                      /newsletters/:splat               301

@@ -1,19 +1,20 @@
 # Willow Waterhole Website — Changelog
 
+## v6.13 · 2026-12-08 · Black Sheep round two: findability behind the scenes
+- Black Sheep #5: 48 old Squarespace URLs that returned 404 now redirect (pages, events, MusicFest, volunteering, giving, retired forms, newsletter pages), plus two wildcards: `/calendar/*` to Events and `/s/*` to the same-named PDF in `/newsletters/`.
+- Black Sheep #5: Organization (nonprofit) structured data on the homepage and About; Event structured data for the December events on Events.
+- Black Sheep #5: new `llms.txt` at the site root summarizing the Greenway, hours, contact and key pages for AI tools.
+- Black Sheep #4 (part one): named GA4 click events in `js/main.js`: `register_click`, `volunteer_click`, `donate_click`, `membership_click`, `phone_click`, `email_click`. Mark the ones that matter as key events in GA4 after deploy.
+- Houston Audubon renamed Birds Houston on About, Things to Do, Prairie and Lakes & Trails. Things to Do bird survey card no longer says "except December."
+- Content QA review fixes: removed the stale `/lakes-trails` rule (the page exists now) and the `/newsletters` rule (newsletters.html exists); `/spring-2026-newsletter` now goes to the archive; `/individual-form(-2)` and `/group-form` go to volunteering; `/reserve-your-event` goes to the event FAQ (new `id="hold-an-event"` on faqs.html). Birds Houston wording tightened on Lakes & Trails, Events, About and Anniversary. llms.txt adds the Flood Control District's role and the newsletter archive.
+- No CSS changes; cache-bust stays at `?v=6.12`.
+
 ## v6.12 · 2026-12-07 · Black Sheep round one: current status and basic fixes
-<<<<<<< Updated upstream
-- Events: calendar refreshed to December. Past August to November items removed; Urban Paths Wellness Walk, Monthly Bird Survey, Volunteer Workday and Family Foraging Clinic added. Featured cards now Family Foraging Clinic and Volunteer Workday.
-- Black Sheep #3: Register button on every Eventbrite event (new `.ev-reg`, used with `.btn .btn-green`); drop-in Bird Survey says no registration is needed (new `.ev-dropin`).
-- Bird Survey partner updated to Birds Houston (formerly Houston Audubon) on the Events page; year-round cards now say the survey runs every month and workday dates vary.
-- Homepage: What's Happening list refreshed to December.
-- Black Sheep #2 (part one): new `contact.html` with phone, email, Conservancy Office and mailing address, plus a park hours CTA. `/contact`, `/contactform` and `/contact-us` now redirect to it instead of About. Contact Us link added to every footer.
-=======
 - Events: calendar refreshed to December. Past August to November items removed; Urban Paths Wellness Walk, Monthly Bird Survey, Volunteer Workday and Family Foraging Clinic added. Featured cards now Family Foraging Clinic and Volunteer Workday, with a new recent workday photo (`images/events/volunteer-workday-group.jpg`).
 - Black Sheep #3: Register button on every Eventbrite event (new `.ev-reg`, used with `.btn .btn-green`); drop-in Bird Survey says no registration is needed (new `.ev-dropin`).
 - Bird Survey partner updated to Birds Houston (formerly Houston Audubon) on the Events page; year-round cards now say the survey runs every month and workday dates vary.
 - Homepage: What's Happening list refreshed to December.
 - Black Sheep #2 (part one): new `contact.html` with phone, email, Conservancy Office and mailing address, plus a park hours CTA. Cards are equal height with buttons aligned (new `.gh-equal` modifier on `.getting-here-grid`). Phone, email and addresses use the new `.gh-key` style: ink color at body size, matching how the site shows other key facts. `/contact`, `/contactform` and `/contact-us` now redirect to it instead of About. Contact Us link added to every footer.
->>>>>>> Stashed changes
 - Black Sheep #12 (part one): footer Translate row removed on all 27 pages until the reviewed Spanish pages ship in v6.16.
 - Black Sheep #5 (part one): duplicate homepage entry removed from `sitemap.xml`; `contact.html` added.
 - Events hero preload corrected to the image the hero actually uses.

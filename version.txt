@@ -1,6 +1,6 @@
-WWGC build v6.12
-2026-12-07
-(Current build. Notes for each round follow, oldest first; v6.12 is at the end.)
+WWGC build v6.13
+2026-12-08
+(Current build. Notes for each round follow, oldest first; v6.13 is at the end.)
 
 Round 2: Conservancy visibility. Bill Burhans' general comment was that the word
 Conservancy is rarely seen, which hurts promotion and fundraising. This round names
@@ -591,13 +591,9 @@ EVENTS (events.html)
   Past August to November listings removed. Watercolor Painting Class (Dec 6) dropped
   as past at ship. December list: Urban Paths Wellness Walk (Dec 12), Monthly Bird
   Survey, Volunteer Workday, Family Foraging Clinic (all Dec 19).
-<<<<<<< Updated upstream
-  Featured cards: Family Foraging Clinic and Volunteer Workday, each with a Register
-=======
   Featured cards: Family Foraging Clinic and Volunteer Workday (new images/events/
   volunteer-workday-group.jpg, a recent workday group photo from Jay, cropped 16:9 at
   1200x675; the weathervane photo read as a Scout project), each with a Register
->>>>>>> Stashed changes
   button. The cards stay whole-card links; the button is a styled span inside the
   link, so there is no nested anchor.
   Black Sheep #3: every Eventbrite event carries a Register button with an
@@ -634,13 +630,10 @@ SITEMAP / REDIRECTS
   /contact, /contactform, /contact-us -> /contact.html (were /about.html).
 
 CSS
-<<<<<<< Updated upstream
-=======
   .gh-equal modifier: equal-height .getting-here-card with buttons pinned to the bottom,
   used on contact.html only; Visit is unchanged.
   .gh-key on .gh-parking-value: ink at 1.05rem for primary info (Contact page). The
   muted .gh-parking-value stays for secondary notes like Visit parking lots.
->>>>>>> Stashed changes
   .ev-reg and .ev-dropin added beside the other .ev- rules, plus .ev-time nowrap so
   event times no longer split mid-range on phones. Additive only.
   Cache-bust unified at ?v=6.12 (pages were split across 6.9, 6.10 and 6.11).
@@ -650,4 +643,68 @@ FLAGGED, NOT CHANGED
   and prairie. Rename is a fact update for a later pass.
   Footer address line still shows the park address (5300 Dryad Drive), which is right
   for visitors; the Contact page carries the office and mailing addresses.
+
+
+================================================================================
+ROUND 10 (v6.13) -- Black Sheep round two: findability behind the scenes
+================================================================================
+Renumbered: the low-review findability work ships before the newsletter stories,
+which become v6.14.
+
+REDIRECTS (_redirects, new block at the end)
+  48 exact paths plus 2 wildcards, grouped by destination. All tested as 404 on
+  Netlify Dec 4 or listed as untested in the Black Sheep plan.
+  Newsletter pages (/fall2025wateringhole and friends) go to newsletters.html for now;
+  repoint each to its story page in v6.14.
+  /s/* -> /newsletters/:splat. Squarespace served the newsletter PDFs from /s/ with the
+  same filenames the repo uses in /newsletters/, so old PDF links land on the same PDF.
+  Judgment calls: /flowers-for-a-lady and /tribute-program -> Donate (no tribute page
+  exists); /store and /digital-products-3-* -> Donate (no store); /reserve-your-event,
+  /individual-form(-2), /group-form, /contacttest -> Contact.
+
+STRUCTURED DATA
+  index.html and about.html: NGO block (@id /#organization) with Nonprofit501c3, EIN
+  76-0685448, phone, email, Conservancy Office address, Facebook, Instagram, Candid
+  (GuideStar profile) and Charity Navigator. Description uses the locked role phrase:
+  community advocate, fundraiser, and watchdog.
+  events.html: @graph of four Event items matching the December listings. Offers only
+  on the Foraging Clinic (free, per Eventbrite); other prices are not published.
+  This block must be updated at every events refresh.
+
+LLMS.TXT (new, site root)
+  Summary, key facts, and links to the main pages. Uses the site's existing facts and
+  leaves out trail mileage and bird counts until those facts decisions are made.
+
+CLICK TRACKING (js/main.js)
+  One delegated listener sends a GA4 event per matching link click, first match wins:
+  register_click (Eventbrite), volunteer_click (#volunteer or mailto subject
+  Volunteer...), donate_click (donate.html, #donate-form), membership_click
+  (membership.html, membership@ email), phone_click (tel:), email_click (other mailto).
+  Parameters: link_url, link_text, link_location (nav, footer, page).
+  Jay's step after deploy: GA4 Admin > Data display > Events, mark key events once the
+  events have fired at least once (can take up to 24 hours to appear).
+
+BIRDS HOUSTON
+  about.html (team title, partner card), thingstodo.html (2), prairie.html (1),
+  lakes-trails.html (Audubon Trail note keeps the former name; Birding Center line).
+  Things to Do bird survey card: "except December" removed to match Events.
+
+CONTENT QA REVIEW (independent reviewer, Dec 8), fixes applied
+  _redirects: deleted /lakes-trails -> thingstodo (lakes-trails.html exists) and
+  /newsletters -> news (newsletters.html exists); /spring-2026-newsletter ->
+  newsletters.html; /individual-form, /individual-form-2, /group-form ->
+  getinvolved.html#volunteer (matches the Individuals / Groups volunteer list);
+  /reserve-your-event -> faqs.html#hold-an-event (id added to that FAQ).
+  Wording: Audubon Trail "is named for Houston Audubon, now Birds Houston"; Events puts
+  "(formerly Houston Audubon)" on the first mention; About partner card "the Greenway's
+  standing"; Anniversary 2007 milestone names Houston Audubon (now Birds Houston).
+  llms.txt: Flood Control District engineers and maintains the infrastructure;
+  newsletter archive link added.
+  Flagged for later, not changed: news.html spotlight still says "Coming This Fall,
+  November 7" for Colors of the Prairie; /s/* covers newsletters only (other old /s/
+  files need specific rules from Search Console at go-live); Donate page has no
+  tribute or matching-gift line; role phrase lives only in metadata; older
+  "managed/stewards" wording on About and the Donald Perkins Trail article; Lakes &
+  Trails says the Birding Center hosts the bird counts while Events says they meet at
+  The Gathering Place lot.
 
