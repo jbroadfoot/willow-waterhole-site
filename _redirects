@@ -11,7 +11,7 @@
 /financials-reports           /about.html#financials 301
 /events                       /events.html          301
 /events-1                     /events.html          301
-/spring-2026-newsletter       /newsletters.html     301
+/spring-2026-newsletter       /news/watering-hole-spring-2026.html 301
 /flood-control                /about.html#flood-control 301
 /willow-waterhole-bayou       /about.html#flood-control 301
 /houstons-flood-problem       /about.html#flood-control 301
@@ -48,7 +48,7 @@
 /pastnewsletter               /newsletters.html     301
 
 # v6.13 · Old Squarespace URLs that returned 404 on Netlify (tested Dec 4, 2026)
-# Black Sheep #5. Newsletter pages point to the archive until the web stories ship.
+# Black Sheep #5. v6.14: each old newsletter page now lands on its web story in /news/ (Black Sheep #10).
 # Pages
 /home                                     /                                 301
 /lakes-trails-bkup-07-15-25               /lakes-trails.html                301
@@ -94,16 +94,18 @@
 /group-form                               /getinvolved.html#volunteer       301
 /contacttest                              /contact.html                     301
 # Newsletters
-/fall2025wateringhole                     /newsletters.html                 301
-/fall-2025-wateringhole-p2                /newsletters.html                 301
-/fall-2025-wateringhole-p3                /newsletters.html                 301
-/winter2026wateringhole-pg1               /newsletters.html                 301
-/winter-2026-wateringhole-p2              /newsletters.html                 301
-/winter2026wateringholep3                 /newsletters.html                 301
-/spring2026wateringhole-p3                /newsletters.html                 301
-/fall-2026-wateringhole                   /newsletters.html                 301
-/fall2026newsletterpg2                    /newsletters.html                 301
-/fall2026newsletterpg3                    /newsletters.html                 301
+/fall2025wateringhole                     /news/watering-hole-fall-2025.html        301
+/fall-2025-wateringhole-p2                /news/watering-hole-fall-2025.html        301
+/fall-2025-wateringhole-p3                /news/watering-hole-fall-2025.html        301
+/winter2026wateringhole-pg1               /news/watering-hole-winter-2026.html      301
+/winter-2026-wateringhole-p2              /news/watering-hole-winter-2026.html      301
+/winter2026wateringholep3                 /news/watering-hole-winter-2026.html      301
+/spring2026wateringhole-p3                /news/watering-hole-spring-2026.html      301
+/spring2026newsletterpg1-pg2              /news/watering-hole-spring-2026.html      301
+/spring2026newletterpg1-pg2               /news/watering-hole-spring-2026.html      301
+/fall-2026-wateringhole                   /news/watering-hole-fall-2026.html        301
+/fall2026newsletterpg2                    /news/watering-hole-fall-2026.html        301
+/fall2026newsletterpg3                    /news/watering-hole-fall-2026.html        301
 # Wildcards last: old event detail pages, and Squarespace PDF links (/s/ files share
 # filenames with /newsletters/, so each old PDF link lands on the same PDF)
 /calendar/*                               /events.html                      301
