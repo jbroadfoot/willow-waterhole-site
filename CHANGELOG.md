@@ -1,5 +1,15 @@
 # Willow Waterhole Website — Changelog
 
+## v6.15 · 2026-12-08 · Black Sheep #6 and #9: Learn hub, questions and voice
+- New `learn.html` (Black Sheep #9), from approved mockup v3.1: six answer-first question cards with photos, four topic tiles, learn-by-doing programs. Hero photo at `images/learn/student-birders-sh.jpg`; the copy in `images/activities/` is now unused and can be deleted. Linked from Things to Do, News and a new Learn link in the footer Explore column (all 48 pages). Listed in `sitemap.xml` and `llms.txt`.
+- FAQ: four new questions (safety, biking, best time to visit, how to support). The FAQPage structured data now carries all 25 questions (was 6).
+- Question-led headings and intros (Black Sheep #6) on Plan Your Visit (4) and Things to Do (2).
+- Say-this-not-that swaps from the Messaging Toolkit: "detention basins" and "basin complex" to "lakes" (About, FAQ, Lakes & Trails; one explanatory FAQ use and the flood article kept); "programming" to "programs"; "WWGC" and "the organization" to "the Conservancy". About history now says the lakes sit on Willow Waterhole Bayou, which drains to Brays Bayou.
+- Warmth edits on Get Involved, Membership, Donate and the Plan Your Visit blurb. Homepage hero: "Nearly 250 bird species."
+- Seasonal guide on Plan Your Visit holds all four seasons; a small inline script shows the current one by month, so it changes every year with no edits.
+- Accuracy: Membership no longer promises school programming; Things to Do no longer says the outdoor classroom welcomes school groups.
+- No CSS changes; cache-bust strings unchanged.
+
 ## v6.13 · 2026-12-08 · Black Sheep round two: findability behind the scenes
 - Black Sheep #5: 48 old Squarespace URLs that returned 404 now redirect (pages, events, MusicFest, volunteering, giving, retired forms, newsletter pages), plus two wildcards: `/calendar/*` to Events and `/s/*` to the same-named PDF in `/newsletters/`.
 - Black Sheep #5: Organization (nonprofit) structured data on the homepage and About; Event structured data for the December events on Events.
